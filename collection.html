@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penaku - Toko Buku</title>
+    <link rel="stylesheet" href="collection.css">
+    <link rel="icon" type="image/png" href="background/favicon.png">
+    <script src="https://kit.fontawesome.com/027ca6f9e5.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header id="home" class="main-header">
+
+        <!-- Judul di header -->
+        <div class="header-left">
+        
+            <!-- gambar logo -->
+            <img src="background/logo.png" alt="logo penaku">
+            <h1>Penaku</h1>
+
+        </div>
+
+        <form class="search-container">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="search" name="search" placeholder="search">
+        </form>
+
+        <button onclick="toggledarkmode()"><i class="fa-solid fa-moon"></i></button>
+
+    </header>
+
+    <!-- Navigation bar -->
+    <nav class="navbar-container">
+        <ul class="ul-navbar">
+            <li class="li-navbar"><a href="index.html">Home</a></li>
+            
+            <li class="li-navbar dropdown">
+                <a href="about.html" class="dropbtn">About <i class="fa-solid fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="about.html#about">Tentang Kami</a>
+                    <a href="about.html#visi">Visi Kami</a>
+                    <a href="about.html#misi">Misi Kami</a>
+                </div>
+            </li>
+            <li class="li-navbar dropdown">
+                <a href="collection.html" class="dropbtn">Collections <i class="fa-solid fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="collection.html#kedokteran">Kedokteran</a>
+                    <a href="collection.html#self-improvement">Self Improvement</a>
+                    <a href="collection.html#fiksi">Fiksi</a>
+                    <a href="collection.html#resep-masakan">Resep Masakan</a>
+                </div>
+            </li>
+            <li class="li-navbar"><a href="review.html">Reviews</a></li>
+            <li class="li-navbar"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    
+<div class="about-container">
+
+   <!-- sidebar di kiri -->
+   <aside class="sidebar">
+
+    <div class="sidebar-card">
+          <img src="koleksi-buku/artikel 3.jpg" alt="Artikel 3">
+          <h3>Mengapa Membaca Buku Bisa Mengubah Cara Kita Berpikir?</h3>
+          <p>Membaca bukan hanya menambah pengetahuan, tapi juga melatih otak untuk berpikir kritis dan terbuka terhadap sudut pandang baru.</p>
+          <a href="https://share.google/TPFo8rPic3uTaexjM" class="read-more">Read More</a>
+      </div>
+
+      <div class="sidebar-card">
+          <img src="koleksi-buku/artikel 1.jpeg" alt="Artikel 1">
+          <h3>Lebih Baik Membaca Lewat Layar atau Buku Fisik? Book Lovers Wajib Tahu</h3>
+          <p>Benarkah lebih baik membaca lewat buku fisik disbanding layar? Begini penjelasannya.</p>
+          <a href="https://share.google/vbkB2p2fcLJaqJhv5" class="read-more">Read More</a>
+      </div>
+
+      <div class="sidebar-card">
+          <img src="koleksi-buku/artikel 2.jpg" alt="Artikel 2">
+          <h3>12 Rekomendasi Buku untuk Remaja, Bacaan Seru yang Bisa Mengubah Cara Pandang Hidup</h3>
+          <p>Bingung mau baca buku apa? Artikel ini merekomendasikan buku-buku terbaik untuk remaja yang akan menginspirasi dan menghibur!</p>
+          <a href="https://share.google/ik0vx5nU1qusGsVU8 " class="read-more">Read More</a>
+      </div>
+
+    </aside>
+
+    <div class="collection-main">
+
+    <!-- collection section -->
+    <div class="collection" id="kedokteran">
+        <h1>Kedokteran</h1>
+    </div>
+    
+    <section class="collection-card">
+        <div class="card-container">
+            <div class="card">
+                <img src="koleksi-buku/kedokteran/belajar istilah.jpg" alt="Buku Kedokteran 1">
+                <h3>Belajar istilah Kedokteran edisi kedua: Learning Medical Terminology</h3>
+                <p>Liliana Sugiharto, Aster Setiadi</p>
+                <span class="price">Rp 80.000</span>
+                <button>Order Now</button>
+            </div>
+            
+            <div class="card">
+                <img src="koleksi-buku/kedokteran/Kamus_Lengkap_Kedokteran.jpg" alt="Buku Kedokteran 2">
+                <h3>Kamus Lengkap Kedokteran</h3>
+                <p>YAUKA TAKAS</p>
+                <span class="price">Rp 99.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/kedokteran/Ilmu Kedokteran Forensik & Medikolegal.jpg" alt="Buku Kedokteran 3">
+                <h3>Ilmu Kedokteran Forensik & Medikolegal</h3>
+                <p>Dr. Iwan Aflanie</p>
+                <span class="price">Rp 102.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/kedokteran/anatomi tubuh.jpg" alt="Buku Kedokteran 4">
+                <h3>Anatomi Tubuh Manusia Tingkat Dasar</h3>
+                <p>Gastin Gabriel Jangkang, Oski Illiandri</p>
+                <span class="price">Rp 195.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/kedokteran/Ensiklopedia Kedokteran.jpg" alt="Buku Kedokteran 5">
+                <h3>Ensiklopedia Kedokteran Populer: 33 Sindrom</h3>
+                <p>Prof.Dr.dr.Anies, M.Kes, PKK</p>
+                <span class="price">Rp110.000</span>
+                <button>Order Now</button>
+            </div>    
+        </div>
+    </section>
+    
+    <div class="collection" id="self-improvement">
+        <h1>Self Improvment</h1>
+    </div>
+    
+    <section class="collection-card">
+        <div class="card-container">
+            <div class="card">
+                <img src="koleksi-buku/motivasi/jika kita.jpg" alt="Buku Self Improvment 1">
+                <h3>Jika Kita Tak Pernah Jadi Apa-Apa</h3>
+                <p>Alvi Syahrin</p>
+                <span class="price">Rp 99.000</span>
+                <button>Order Now</button>
+            </div>
+            
+            <div class="card">
+                <img src="koleksi-buku/motivasi/filosofi.jpg" alt="Buku Self Improvment 2">
+                <h3>Filosofi Teras (New Cover)</h3>
+                <p>Henry Manampiring</p>
+                <span class="price">Rp 108.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/motivasi/atomic.jpg" alt="Buku Self Improvment 3">
+                <h3>Atomic Habits: Perubahan Kecil yang memberikan hasil luar biasa</h3>
+                <p>James Clear</p>
+                <span class="price">Rp 99.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/motivasi/7 highly.jpg" alt="Buku Self Improvment 4">
+                <h3>The 7 Habits of Highly Effective People</h3>
+                <p>Stephen R. Covey</p>
+                <span class="price">Rp 170.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/motivasi/Bicara-Itu-Ada-Seninya.jpg" alt="Buku Self Improvment 5">
+                <h3>Bicara Itu Ada Seninya</h3>
+                <p>Oh Su Hyang</p>
+                <span class="price">Rp 89.000</span>
+                <button>Order Now</button>
+            </div>
+            
+            <div class="card">
+                <img src="koleksi-buku/motivasi/think and grow.jpg" alt="Buku Self Improvment 6">
+                <h3>Think And Grow Rich</h3>
+                <p>Napoleon Hill</p>
+                <span class="price">Rp 105.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/motivasi/sebuah seni.jpg" alt="Buku Self Improvment 7">
+                <h3>Sebuah Seni untuk Bersikap Bodo Amat</h3>
+                <p>Mark Manson</p>
+                <span class="price">Rp 78.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/motivasi/jangan.jpg" alt="Buku Self Improvment 8">
+                <h3>Jangan Membuat Masalah Kecil Jadi Masalah Besar</h3>
+                <p>Richard Carlson</p>
+                <span class="price">Rp 68.000</span>
+                <button>Order Now</button>
+            </div>
+
+        </div>
+    </section>
+    
+    <div class="collection" id="fiksi">
+        <h1>Fiksi</h1>
+    </div>
+    
+    <section class="collection-card">
+        <div class="card-container">
+            <div class="card">
+                <img src="koleksi-buku/fiksi/goodbye cat.jpeg" alt="Buku Fiksi 1">
+                <h3>The Goodbye Cat</h3>
+                <p>Arikawa Hiro</p>
+                <span class="price">Rp 109.000</span>
+                <button>Order Now</button>
+            </div>
+            
+            <div class="card">
+                <img src="koleksi-buku/fiksi/bu bungsu.jpg" alt="Buku Fiksi 2">
+                <h3>Bu, Bungsumu Lelah!</h3>
+                <p>Davina Virgianty</p>
+                <span class="price">Rp 99.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/fiksi/a curtain.jpg" alt="Buku Fiksi 3">
+                <h3>A Curtain Twitcher's Book of Murder</h3>
+                <p>Gay Marris</p>
+                <span class="price">Rp 138.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/fiksi/nikola.jpg" alt="Buku Fiksi 4">
+                <h3>Nikola Maldini</h3>
+                <p>Kale</p>
+                <span class="price">Rp 99.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/fiksi/laut-bercerita-leila-s-chudori_gramedia.jpg" alt="Buku Fiksi 5">
+                <h3>Laut Bercerita</h3>
+                <p>Leila S. Chudori</p>
+                <span class="price">Rp 115.000</span>
+                <button>Order Now</button>
+            </div>
+            
+            <div class="card">
+                <img src="koleksi-buku/fiksi/30 juz.jpeg" alt="Buku Fiksi 6">
+                <h3>30 Juz</h3>
+                <p>Romee</p>
+                <span class="price">Rp 99.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/fiksi/imama.jpg" alt="Buku Fiksi 7">
+                <h3>Imama Al-Hafidzh</h3>
+                <p>Tri Lyagustina</p>
+                <span class="price">Rp 99.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/fiksi/komik.png" alt="Buku Fiksi 8">
+                <h3>Komik Next G Vol. 610: HP VS Al-Quran</h3>
+                <p>Almira Syafiiqah, dkk.</p>
+                <span class="price">Rp 39.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/fiksi/moana.jpg" alt="Buku Fiksi 9">
+                <h3>Moana: Seberapa Jauh 'Ku Melangkah</h3>
+                <p>Walt Disney</p>
+                <span class="price">Rp 39.000</span>
+                <button>Order Now</button>
+            </div>
+        </div>
+    </section>
+
+
+    <div class="collection" id="resep-masakan">
+        <h1>Resep Masakan</h1>
+    </div>
+    
+    <section class="collection-card">
+        <div class="card-container">
+            <div class="card">
+                <img src="koleksi-buku/resep masakan/resep 2.jpg" alt="Buku Resep 1">
+                <h3>180 Resep Masakan Nusantara Racikan Nyonya Rumah</h3>
+                <p>Julie Sutarjana</p>
+                <span class="price">Rp 50.000</span>
+                <button>Order Now</button>
+            </div>
+            
+            <div class="card">
+                <img src="koleksi-buku/resep masakan/internasional.jpg" alt="Buku Resep 2">
+                <h3>50 Resep Hidangan Internasional Favorit ala Justryandtaste</h3>
+                <p>Endang Indriani</p>
+                <span class="price">Rp 122.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/resep masakan/resep 1.jpg" alt="Buku Resep 5">
+                <h3>Buku Pintar Resep Masakan Food Lovers</h3>
+                <p>Amliah Rachmawati, S.Pd</p>
+                <span class="price">Rp 125.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/resep masakan/masakan padang.jpg" alt="Buku Resep 4">
+                <h3>Resep Masakan Padang Sederhana Dan Murah Meriah</h3>
+                <p>Anissa Nurhidayati</p>
+                <span class="price">Rp 31.000</span>
+                <button>Order Now</button>
+            </div>
+
+            <div class="card">
+                <img src="koleksi-buku/resep masakan/resep 3.jpg" alt="Buku Resep 3">
+                <h3>99+ Resep Masakan Rumahan</h3>
+                <p>Agromedia Pustaka</p>
+                <span class="price">Rp 65.000</span>
+                <button>Order Now</button>
+            </div>
+            
+        </div>
+    </section>
+
+    </div>
+    
+</div>
+
+<!-- footer -->
+    <footer class="main-footer">
+    <div class="footer-container">
+
+        <div class="footer-contact-info">
+            <h3>Hubungi Kami</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Jl. Matahari No. 8, Kota Jakarta Barat</p>
+            <p><i class="fa-solid fa-clock"></i> Senin - Minggu : 08.00 - 20.00 WIB</p>
+            <p><i class="fa-brands fa-whatsapp"></i> xxxx-xxxx-xxxx</p>
+            <p><i class="fa-solid fa-envelope"></i> penaku.official@gmail.com</p>
+        </div>
+        
+        <div class="footer-nav-links">
+            <h3>Navigasi</h3>
+            <ul class="link-list">
+                <li><a href="toko-buku.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="collection.html">Collections</a></li>
+                <li><a href="review.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-time-sosmed">
+            
+            <div class="footer-clock">
+              <h3>Real-Time Clock</h3>
+              <p>Jakarta : <span id="Jakarta"></span></p>
+            </div>
+            
+            <div class="footer-sosmed">
+              <h4>Ikuti Kami</h4>
+              <a href="https://www.instagram.com/_gramedia.com_?igsh=M251ZjJ1ZGhiNms2" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.gramedia.com/?shortlink=018dd4c8-81a3-70e1-b8dd-edc899a81229&utm_medium=gramediacom&utm_source=admitad&utm_campaign=affiliateGramedia&tagtag_uid=Cj0KCQiAq7HIBhDoARIsAOATDxBE_o_Ph1NHqsaghFfIsTFluU05OLrKZa453CpvnHgMbv6Cx9PD2MUaAu1AEALw_wcB&gad_source=1&gad_campaignid=23038737549&gbraid=0AAAABBiSfHB5haJkZcQ8nfahTLXKVnwLA&gclid=Cj0KCQiAq7HIBhDoARIsAOATDxBE_o_Ph1NHqsaghFfIsTFluU05OLrKZa453CpvnHgMbv6Cx9PD2MUaAu1AEALw_wcB" target="_blank"><i class="fa-solid fa-globe"></i></a>
+              <a href="http://www.youtube.com/@GramediaIdeas" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="footer-copyright">
+        <p>&copy; 2025 <b><i>Penaku</i></b>. Website by Aisyah Farahdhiya</p>
+    </div>
+</footer>
+
+
+<script src="toko-buku.js"></script>
+</body>
+</html>

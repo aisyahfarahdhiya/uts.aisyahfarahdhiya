@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penaku - Toko Buku</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="icon" type="image/png" href="background/favicon.png">
+    <script src="https://kit.fontawesome.com/027ca6f9e5.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header id="home" class="main-header">
+
+        <!-- Judul di header -->
+        <div class="header-left">
+        
+            <!-- gambar logo -->
+            <img src="background/logo.png" alt="logo penaku">
+            <h1>Penaku</h1>
+
+        </div>
+
+        <form class="search-container">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="search" name="search" placeholder="search">
+        </form>
+
+        <button onclick="toggledarkmode()"><i class="fa-solid fa-moon"></i></button>
+
+    </header>
+
+    <!-- Navigation bar -->
+    <nav class="navbar-container">
+        <ul class="ul-navbar">
+            <li class="li-navbar"><a href="index.html">Home</a></li>
+            
+            <li class="li-navbar dropdown">
+                <a href="about.html" class="dropbtn">About <i class="fa-solid fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="about.html#about">Tentang Kami</a>
+                    <a href="about.html#visi">Visi Kami</a>
+                    <a href="about.html#misi">Misi Kami</a>
+                </div>
+            </li>
+            <li class="li-navbar dropdown">
+                <a href="collection.html" class="dropbtn">Collections <i class="fa-solid fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="collection.html#kedokteran">Kedokteran</a>
+                    <a href="collection.html#self-improvement">Self Improvement</a>
+                    <a href="collection.html#fiksi">Fiksi</a>
+                    <a href="collection.html#resep-masakan">Resep Masakan</a>
+                </div>
+            </li>
+            <li class="li-navbar"><a href="review.html">Reviews</a></li>
+            <li class="li-navbar"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    
+<div class="contact-container">
+
+   <!-- sidebar di kiri -->
+   <aside class="sidebar">
+
+    <div class="sidebar-card">
+          <img src="koleksi-buku/artikel 3.jpg" alt="Artikel 3">
+          <h3>Mengapa Membaca Buku Bisa Mengubah Cara Kita Berpikir?</h3>
+          <p>Membaca bukan hanya menambah pengetahuan, tapi juga melatih otak untuk berpikir kritis dan terbuka terhadap sudut pandang baru.</p>
+          <a href="https://share.google/TPFo8rPic3uTaexjM" class="read-more">Read More</a>
+      </div>
+
+      <div class="sidebar-card">
+          <img src="koleksi-buku/artikel 1.jpeg" alt="Artikel 1">
+          <h3>Lebih Baik Membaca Lewat Layar atau Buku Fisik? Book Lovers Wajib Tahu</h3>
+          <p>Benarkah lebih baik membaca lewat buku fisik disbanding layar? Begini penjelasannya.</p>
+          <a href="https://share.google/vbkB2p2fcLJaqJhv5" class="read-more">Read More</a>
+      </div>
+
+      <div class="sidebar-card">
+          <img src="koleksi-buku/artikel 2.jpg" alt="Artikel 2">
+          <h3>12 Rekomendasi Buku untuk Remaja, Bacaan Seru yang Bisa Mengubah Cara Pandang Hidup</h3>
+          <p>Bingung mau baca buku apa? Artikel ini merekomendasikan buku-buku terbaik untuk remaja yang akan menginspirasi dan menghibur!</p>
+          <a href="https://share.google/ik0vx5nU1qusGsVU8 " class="read-more">Read More</a>
+      </div>
+
+    </aside>
+
+    <div class="contact-main">
+
+        <!-- Form Hubungi Kami -->
+    <section id="contact" class="contact-section">
+        <h2>Hubungi Kami</h2>
+        <br>
+       
+    <form class="contact-form">
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" name="nama">
+        
+        <label for="email">Email:</label>
+        <input type="text" id="email" name="email">
+        
+        <label for="episode">Nomor Telepon:</label>
+        <input type="text" id="nomor telepon" name="nomor telepon">
+        
+        <label for="pesan">Pesan:</label>
+        <textarea id="pesan" name="pesan"></textarea>
+    
+    <button type="submit" class="submit-btn">Kirim Pesan</button>
+    
+    </form>
+    
+    </section>
+
+    <section id="video" class="video-yt">
+        <div class="video-gallery">
+            <iframe src="https://www.youtube.com/embed/IT2b4TJNH6c?si" title="Video trailer" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"  allowfullscreen></iframe>
+        </div>
+    </section>
+
+    </div>
+
+</div>
+
+<!-- footer -->
+    <footer class="main-footer">
+    <div class="footer-container">
+
+        <div class="footer-contact-info">
+            <h3>Hubungi Kami</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Jl. Matahari No. 8, Kota Jakarta Barat</p>
+            <p><i class="fa-solid fa-clock"></i> Senin - Minggu : 08.00 - 20.00 WIB</p>
+            <p><i class="fa-brands fa-whatsapp"></i> xxxx-xxxx-xxxx</p>
+            <p><i class="fa-solid fa-envelope"></i> penaku.official@gmail.com</p>
+        </div>
+        
+        <div class="footer-nav-links">
+            <h3>Navigasi</h3>
+            <ul class="link-list">
+                <li><a href="toko-buku.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="collection.html">Collections</a></li>
+                <li><a href="review.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-time-sosmed">
+            
+            <div class="footer-clock">
+              <h3>Real-Time Clock</h3>
+              <p>Jakarta : <span id="Jakarta"></span></p>
+            </div>
+            
+            <div class="footer-sosmed">
+              <h4>Ikuti Kami</h4>
+              <a href="https://www.instagram.com/_gramedia.com_?igsh=M251ZjJ1ZGhiNms2" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.gramedia.com/?shortlink=018dd4c8-81a3-70e1-b8dd-edc899a81229&utm_medium=gramediacom&utm_source=admitad&utm_campaign=affiliateGramedia&tagtag_uid=Cj0KCQiAq7HIBhDoARIsAOATDxBE_o_Ph1NHqsaghFfIsTFluU05OLrKZa453CpvnHgMbv6Cx9PD2MUaAu1AEALw_wcB&gad_source=1&gad_campaignid=23038737549&gbraid=0AAAABBiSfHB5haJkZcQ8nfahTLXKVnwLA&gclid=Cj0KCQiAq7HIBhDoARIsAOATDxBE_o_Ph1NHqsaghFfIsTFluU05OLrKZa453CpvnHgMbv6Cx9PD2MUaAu1AEALw_wcB" target="_blank"><i class="fa-solid fa-globe"></i></a>
+              <a href="http://www.youtube.com/@GramediaIdeas" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="footer-copyright">
+        <p>&copy; 2025 <b><i>Penaku</i></b>. Website by Aisyah Farahdhiya</p>
+    </div>
+</footer>
+
+<script src="toko-buku.js"></script>
+</body>
+</html>
+
+
+
+    

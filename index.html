@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Penaku - Toko Buku</title>
+    <link rel="stylesheet" href="toko-buku.css">
+    <link rel="icon" type="image/png" href="background/favicon.png">
+    <script src="https://kit.fontawesome.com/027ca6f9e5.js" crossorigin="anonymous"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Lora&family=Playfair+Display:wght@600&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    
+    <header id="home" class="main-header">
+
+        <!-- Judul di header -->
+        <div class="header-left">
+        
+            <!-- gambar logo -->
+            <img src="background/logo.png" alt="logo penaku">
+            <h1>Penaku</h1>
+
+        </div>
+
+        <form class="search-container">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="text" id="search" name="search" placeholder="search">
+        </form>
+
+        <button onclick="toggledarkmode()"><i class="fa-solid fa-moon"></i></button>
+
+    </header>
+
+    <!-- Navigation bar -->
+    <nav class="navbar-container">
+        <ul class="ul-navbar">
+            <li class="li-navbar"><a href="index.html">Home</a></li>
+            
+            <li class="li-navbar dropdown">
+                <a href="about.html" class="dropbtn">About <i class="fa-solid fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="about.html#about">Tentang Kami</a>
+                    <a href="about.html#visi">Visi Kami</a>
+                    <a href="about.html#misi">Misi Kami</a>
+                </div>
+            </li>
+            <li class="li-navbar dropdown">
+                <a href="collection.html" class="dropbtn">Collections <i class="fa-solid fa-caret-down"></i></a>
+                <div class="dropdown-content">
+                    <a href="collection.html#kedokteran">Kedokteran</a>
+                    <a href="collection.html#self-improvement">Self Improvement</a>
+                    <a href="collection.html#fiksi">Fiksi</a>
+                    <a href="collection.html#resep-masakan">Resep Masakan</a>
+                </div>
+            </li>
+            <li class="li-navbar"><a href="review.html">Reviews</a></li>
+            <li class="li-navbar"><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <main class="container">
+
+    <!-- Ucapan selamat datang -->
+    <section id="welcome" class="selamat-datang">
+        <div class="welcome">
+            <h1>Selamat Datang di <span>Penaku</span></h1>
+            <p>Temukan cerita yang akan menginspirasi setiap halaman hidupmu</p>
+        </div>
+    </section>
+
+    <!-- Card alasan -->
+    <section id="card" class="card-container">
+        
+        <div class="card-alasan" id="card-1">
+            <i class="fa-solid fa-certificate" alt="card-alasan1"></i>
+            <h3>100% Original</h3>
+            <p>Semua buku di Penaku dijamin asli dan berkualitas. Kami bekerja sama langsung dengan penerbit resmi agar kamu bisa membaca dengan tenang tanpa khawatir produk palsu</p>
+        </div>
+
+        <div class="card-alasan" id="card-2">
+            <i class="fa-solid fa-book-open-reader" alt="card-alasan2"></i>
+            <h3>Koleksi Lengkap & Terupdate</h3>
+            <p>Dari novel populer sampai buku langka, semuanya tersedia di sini. Kami selalu menambah koleksi baru setiap minggu agar kamu gak ketinggalan bacaan terbaru</p>
+        </div>
+
+        <div class="card-alasan" id="card-3">
+            <i class="fa-solid fa-truck-fast" alt="card-alasan3"></i>
+            <h3>Pengiriman Cepat & Aman</h3>
+            <p>Buku kesayanganmu dikemas rapi dan dikirim secepat mungkin. Kami pastikan setiap paket tiba dalam kondisi terbaik langsung di tanganmu</p>
+        </div>
+
+    </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="main-footer">
+    <div class="footer-container">
+
+        <div class="footer-contact-info">
+            <h3>Hubungi Kami</h3>
+            <p><i class="fa-solid fa-location-dot"></i> Jl. Matahari No. 8, Kota Jakarta Barat</p>
+            <p><i class="fa-solid fa-clock"></i> Senin - Minggu : 08.00 - 20.00 WIB</p>
+            <p><i class="fa-brands fa-whatsapp"></i> xxxx-xxxx-xxxx</p>
+            <p><i class="fa-solid fa-envelope"></i> penaku.official@gmail.com</p>
+        </div>
+        
+        <div class="footer-nav-links">
+            <h3>Navigasi</h3>
+            <ul class="link-list">
+                <li><a href="toko-buku.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="collection.html">Collections</a></li>
+                <li><a href="review.html">Reviews</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-time-sosmed">
+            
+            <div class="footer-clock">
+              <h3>Real-Time Clock</h3>
+              <p>Jakarta : <span id="Jakarta"></span></p>
+            </div>
+            
+            <div class="footer-sosmed">
+              <h4>Ikuti Kami</h4>
+              <a href="https://www.instagram.com/_gramedia.com_?igsh=M251ZjJ1ZGhiNms2" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+              <a href="https://www.gramedia.com/?shortlink=018dd4c8-81a3-70e1-b8dd-edc899a81229&utm_medium=gramediacom&utm_source=admitad&utm_campaign=affiliateGramedia&tagtag_uid=Cj0KCQiAq7HIBhDoARIsAOATDxBE_o_Ph1NHqsaghFfIsTFluU05OLrKZa453CpvnHgMbv6Cx9PD2MUaAu1AEALw_wcB&gad_source=1&gad_campaignid=23038737549&gbraid=0AAAABBiSfHB5haJkZcQ8nfahTLXKVnwLA&gclid=Cj0KCQiAq7HIBhDoARIsAOATDxBE_o_Ph1NHqsaghFfIsTFluU05OLrKZa453CpvnHgMbv6Cx9PD2MUaAu1AEALw_wcB" target="_blank"><i class="fa-solid fa-globe"></i></a>
+              <a href="http://www.youtube.com/@GramediaIdeas" target="_blank"><i class="fa-brands fa-youtube"></i></a>
+            </div>
+            
+        </div>
+    </div>
+    
+    <div class="footer-copyright">
+        <p>&copy; 2025 <b><i>Penaku</i></b>. Website by Aisyah Farahdhiya</p>
+    </div>
+</footer>
+
+
+<script src="toko-buku.js"></script>
+</body>
+</html>

@@ -1,0 +1,406 @@
+/* --- 1. General Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+p, li, a, button {
+  font-family: 'Lora', serif;
+}
+
+body.dark-mode {
+  background-color: #e7d0a8;
+  color: #f4ede1; 
+}
+
+/* --- 2. Header --- */
+.main-header {
+  background-color: #6b4f4f; 
+  color: #f4ede1;
+  padding: 35px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  top: 0;
+  z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    align-items: center; 
+    gap: 20px;
+}
+
+.main-header h1 {
+  font-size: 2em;
+  letter-spacing: 1px;
+  margin-left: 0;
+  font-style: italic;
+}
+
+.main-header img {
+    width: 12%;
+    height: 12%;
+    object-fit: contain;
+    padding: 5px;
+}
+
+.main-header button {
+  background: none;
+  border: none;
+  color: #f4ede1;
+  font-size: 1.3em;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: color 0.3s;
+}
+
+.main-header button:hover {
+  color: #d9b08c; 
+}
+
+/* search bar section */
+.search-container {
+   background-color: #e8d8c3;
+   width: 430px;
+   height: 35px;
+   border-radius: 50px;
+   display: flex;
+   align-items: center;
+   justify-content: flex-start;
+   padding: 0px 20px;
+   gap: 10px;
+}
+
+input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: none;
+    font-size: 1.0em;
+    color: #6b4f4f;
+    margin-left: 8px;
+}
+
+.fa-solid:hover {
+    color: #d4b47d;
+    cursor: pointer;
+}
+
+/* --- 3. Navbar --- */
+.navbar-container {
+  background-color: #e8d8c3; 
+  padding: 20px 0;
+}
+
+.ul-navbar {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 25px;
+}
+
+.li-navbar a {
+  text-decoration: none;
+  color: #6b4f4f;
+  font-weight: 500;
+  transition: color 0.3s;
+  font-size: 1.2em;
+}
+
+.li-navbar a:hover {
+  color: #ad8959; 
+}
+
+/* --- 4. container --- */
+.about-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.sidebar {
+  flex: 1;
+  background-color: #ffffff;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 300px;
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+.sidebar-card {
+  margin-bottom: 25px;
+}
+
+.sidebar img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.sidebar-card h3 {
+  color: #6b4f4f;
+  font-size: 1.1em;
+  margin: 10px 0;
+}
+
+.sidebar-card p {
+  color: #6b4f4f;
+  font-size: 0.95em;
+  text-align: justify;
+}
+
+.sidebar-card .read-more {
+  display: inline-block;
+  margin-top: 8px;
+  color: #6b4f4f;
+  text-decoration: underline;
+}
+
+/* --- 5. collection --- */
+.collection-main {
+  flex: 2;
+}
+
+.collection h1 {
+  padding-left: 10px;
+  color: #6b4f4f;
+  text-align: left;
+  border-left: 2px solid #6b4f4f;
+  font-size: 1.9em;
+  margin: 40px auto 10px auto;
+  width: 800px;
+}
+
+/* --- Card --- */
+.card-container {
+  display: flex;
+  flex-wrap: wrap;          /* biar card bisa turun ke bawah */
+  justify-content: center;  /* rata tengah */
+  gap: 25px;
+  padding: 10px 20px;
+}
+
+.card {
+  background-color: #fff;
+  border-radius: 20px;
+  width: 220px;
+  padding: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 400px; 
+  text-align: center;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  width: 100%;
+  height: 310px;
+  border-radius: 10px;
+  margin-bottom: 10px;
+  object-fit: cover;
+  text-align: center;
+}
+
+.card h3 {
+  font-size: 18px;
+  color: #6b4f4f;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #5a3a2c;
+  font-size: 0.95em;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.price {
+  display: block;
+  color: #6b4f4f;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+button {
+  background-color: #5a3a2c;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 0.95em;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #a77a67;
+}
+
+/* --- 6. Footer --- */
+/* --- 6. Footer --- */
+.main-footer {
+  background-color: #6b4f4f;
+  padding: 40px 50px 30px;
+  color: #f4ede1;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-left: 70px;
+}
+
+.main-footer h3, .main-footer h4 {
+  color: #f4ede1;
+  margin-bottom: 15px;
+}
+
+.main-footer h3 { 
+  font-size: 1.4em; 
+}
+
+.main-footer h4 { 
+  font-size: 1.2em; 
+}
+
+.footer-contact-info {
+  flex: 1.2; 
+  min-width: 250px;
+}
+
+.footer-contact-info p {
+  color: #f4ede1;
+  font-size: 0.95em;
+  margin-bottom: 10px;
+}
+
+.footer-contact-info i {
+  margin-right: 8px;
+  font-size: 1.05em;
+}
+
+.footer-nav-links {
+  flex: 1;
+  min-width: 150px;
+}
+
+.link-list { 
+  list-style: none;
+  padding: 0;
+}
+
+.link-list li a {
+  color: #f4ede1; 
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px; 
+  font-size: 0.95em;
+  transition: color 0.3s;
+}
+
+.link-list li a:hover {
+  color: #d4b47d;
+}
+
+.footer-time-sosmed {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column; 
+  gap: 25px; 
+}
+
+.footer-clock p {
+  font-size: 1.05em;
+}
+
+.footer-sosmed a {
+  color: #f4ede1;
+  font-size: 1.3em;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-sosmed a:hover {
+  color: #d4b47d;
+}
+
+/* copyright */
+.footer-copyright {
+  text-align: center;
+  border-top: 2px solid #f4ede1;
+  margin-top: 40px;
+  padding-top: 15px;
+  font-size: 1.0em;
+  color: #f4ede1;
+}
+
+/* --- drop down --- */
+.dropdown {
+  position: relative; 
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none; 
+  position: absolute;
+  background-color: #f4ede1; 
+  min-width: 190px;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+  z-index: 1; 
+  top: 100%; 
+  left: 0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+/* style untuk link di dalam dropdown */
+.dropdown-content a {
+  color: #6b4f4f; 
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 1.0em;
+  transition: background-color 0.3s ease, color 0.3s ease; 
+}
+
+.dropdown-content a:hover {
+  background-color: #e8d8c3; 
+  color: #ad8959; 
+}
+
+.dropdown:hover .dropdown-content {
+  display: block; 
+}
+
+/* style untuk tombol utama dropdown (collections/about) */
+.dropbtn {
+    text-decoration: none;
+    padding-right: 5px;
+}

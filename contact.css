@@ -1,0 +1,450 @@
+/* --- 1. General Reset & Base Styles --- */
+* {
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+h1, h2, h3 {
+  font-family: 'Playfair Display', serif;
+}
+
+p, li, a, button {
+  font-family: 'Lora', serif;
+}
+
+body.dark-mode {
+  background-color: #e7d0a8;
+  color: #f4ede1; 
+}
+
+/* --- 2. Header --- */
+.main-header {
+  background-color: #6b4f4f; 
+  color: #f4ede1;
+  padding: 35px 50px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.15);
+  top: 0;
+  z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    align-items: center; 
+    gap: 20px;
+}
+
+.main-header h1 {
+  font-size: 2em;
+  letter-spacing: 1px;
+  margin-left: 0;
+  font-style: italic;
+}
+
+.main-header img {
+    width: 12%;
+    height: 12%;
+    object-fit: contain;
+    padding: 5px;
+}
+
+.main-header button {
+  background: none;
+  border: none;
+  color: #f4ede1;
+  font-size: 1.3em;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: color 0.3s;
+}
+
+.main-header button:hover {
+  color: #d9b08c; 
+}
+
+/* search bar section */
+.search-container {
+  background-color: #e8d8c3;
+  width: 430px;
+  height: 35px;
+  border-radius: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 0px 20px;
+  gap: 10px;
+}
+
+input {
+  flex: 1;
+  border: none;
+  outline: none;
+  background: none;
+  font-size: 1.0em;
+  color: #6b4f4f;
+  margin-left: 8px;
+}
+
+.fa-solid:hover {
+  color: #d4b47d;
+  cursor: pointer;
+}
+
+/* --- 3. Navbar --- */
+.navbar-container {
+  background-color: #e8d8c3; 
+  padding: 20px 0;
+}
+
+.ul-navbar {
+  display: flex;
+  justify-content: center;
+  list-style: none;
+  gap: 25px;
+}
+
+.li-navbar a {
+  text-decoration: none;
+  color: #6b4f4f;
+  font-weight: 500;
+  transition: color 0.3s;
+  font-size: 1.2em;
+}
+
+.li-navbar a:hover {
+  color: #ad8959; 
+}
+
+/* --- 4. container --- */
+.contact-container {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 30px;
+  margin: 40px auto;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.sidebar {
+  flex: 1;
+  background-color: #f4ede1;
+  border-radius: 10px;
+  padding: 15px;
+  max-width: 300px;
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.sidebar-card {
+  margin-bottom: 25px;
+}
+
+.sidebar img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+.sidebar-card h3 {
+  color: #6b4f4f;
+  font-size: 1.1em;
+  margin: 10px 0;
+}
+
+.sidebar-card p {
+  color: #6b4f4f;
+  font-size: 0.95em;
+  text-align: justify;
+}
+
+.sidebar-card .read-more {
+  display: inline-block;
+  margin-top: 8px;
+  color: #6b4f4f;
+  text-decoration: underline;
+}
+
+/* --- 5. contact us --- */
+.contact-main {
+  flex: 2;
+}
+
+/* --- hubungi kami section --- */
+.contact-section {
+  width: 80%;
+  margin: 35px auto;
+  background-color: #f4ede1;
+  border-radius: 10px;
+  padding: 40px 30px;
+  text-align: center;
+  color: #6b4f4f;
+}
+
+.contact-section h2 {
+  padding-bottom: 10px;
+  color: #6b4f4f;
+  text-align: center;
+  border-bottom: 2px solid #6b4f4f;
+  font-size: 1.9em;
+  margin: 5px auto 20px auto;
+  width: 650px;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  max-width: 650px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+.contact-form label {
+  font-weight: 600;
+  color: #6b4f4f;
+  font-size: 1.2em;
+  padding-left: 10px;
+}
+
+.contact-form input,
+.contact-form textarea {
+  padding: 13px 15px;
+  border: 1.5px solid #c4a061;
+  background-color: #ffffff;
+  border-radius: 8px;
+  font-size: 1em;
+  outline: none;
+  transition: border 0.3s ease, box-shadow 0.3s ease;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #7a5e5e;
+  box-shadow: 0 0 8px rgba(111, 169, 199, 0.3);
+}
+
+.contact-form textarea {
+  height: 65px;
+}
+
+/* submit button kesan pesan */
+.submit-btn {
+  background-color: #6b4f4f;
+  color: #ffffff;
+  margin-top: 13px;
+  border: none;
+  padding: 12px 12px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 1.05em;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+  background-color: #6b4f4f;
+  transform: scale(1.02);
+}
+
+/* --- 6. Embed Youtube Section --- */
+.video-yt {
+  text-align: center;
+  margin: 80px auto 60px;
+  color: #4b7a97;
+}
+
+/* --- Galeri Video --- */
+.video-gallery {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 40px;
+  width: 90%;
+  margin: 0 auto;
+}
+
+/* --- Frame Video --- */
+.video-gallery iframe {
+  width: 500px;
+  height: 280px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  border: none;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.video-gallery iframe:hover {
+  transform: scale(1.03);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.18);
+}
+
+/* --- 7. Footer --- */
+.main-footer {
+  background-color: #6b4f4f;
+  padding: 40px 50px 30px;
+  color: #f4ede1;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-left: 70px;
+}
+
+.main-footer h3, .main-footer h4 {
+  color: #f4ede1;
+  margin-bottom: 15px;
+}
+
+.main-footer h3 { 
+  font-size: 1.4em; 
+}
+
+.main-footer h4 { 
+  font-size: 1.2em; 
+}
+
+.footer-contact-info {
+  flex: 1.2; 
+  min-width: 250px;
+}
+
+.footer-contact-info p {
+  color: #f4ede1;
+  font-size: 0.95em;
+  margin-bottom: 10px;
+}
+
+.footer-contact-info i {
+  margin-right: 8px;
+  font-size: 1.05em;
+}
+
+.footer-nav-links {
+  flex: 1;
+  min-width: 150px;
+}
+
+.link-list { 
+  list-style: none;
+  padding: 0;
+}
+
+.link-list li a {
+  color: #f4ede1; 
+  text-decoration: none;
+  display: block;
+  margin-bottom: 8px; 
+  font-size: 0.95em;
+  transition: color 0.3s;
+}
+
+.link-list li a:hover {
+  color: #d4b47d;
+}
+
+.footer-time-sosmed {
+  flex: 1;
+  min-width: 200px;
+  display: flex;
+  flex-direction: column; 
+  gap: 25px; 
+}
+
+.footer-clock p {
+  font-size: 1.05em;
+}
+
+.footer-sosmed a {
+  color: #f4ede1;
+  font-size: 1.3em;
+  margin-right: 15px;
+  transition: color 0.3s ease;
+}
+
+.footer-sosmed a:hover {
+  color: #d4b47d;
+}
+
+/* copyright */
+.footer-copyright {
+  text-align: center;
+  border-top: 2px solid #f4ede1;
+  margin-top: 40px;
+  padding-top: 15px;
+  font-size: 1.0em;
+  color: #f4ede1;
+}
+
+/* --- drop down --- */
+.dropdown {
+  position: relative; 
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none; 
+  position: absolute;
+  background-color: #f4ede1; 
+  min-width: 190px;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+  z-index: 101; 
+  top: 100%; 
+  left: 0;
+  border-radius: 5px;
+  overflow: hidden;
+}
+
+/* style untuk link di dalam dropdown */
+.dropdown {
+  position: relative; 
+  display: inline-block;
+}
+
+.dropdown-content {
+  display: none; 
+  position: absolute;
+  background-color: #f4ede1; 
+  min-width: 190px;
+  box-shadow: 0 8px 16px 0 rgba(0,0,0,0.2);
+  z-index: 101; 
+  top: 100%; 
+  left: 0;
+  border-radius: 5px;
+  overflow: hidden;
+} 
+
+/* style untuk link di dalam dropdown */
+.dropdown-content a {
+  color: #6b4f4f; 
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-size: 1.0em;
+  transition: background-color 0.3s ease, color 0.3s ease; 
+} 
+
+.dropdown-content a:hover {
+  background-color: #e8d8c3; 
+  color: #ad8959; 
+} 
+
+.dropdown:hover .dropdown-content {
+  display: block; 
+}
+
+/* style untuk tombol utama dropdown (collections/about) */
+.dropbtn {
+  text-decoration: none;
+  padding-right: 5px;
+}
